@@ -130,7 +130,6 @@ Currently looking for junior / associate full-stack roles where I can contribute
 
 If you're working on something interesting or have a role that fits my profile, I'd genuinely like to hear from you.
 
-**WhatsApp** — 923069675420
 **Email** — [rizwanullahicp0306@gmail.com](mailto:rizwanullahicp0306@gmail.com)  
 **LinkedIn** — [linkedin.com/in/rizwan-ullah-b74793290](https://www.linkedin.com/in/rizwan-ullah-b74793290/)  
 **GitHub** — you're already here
